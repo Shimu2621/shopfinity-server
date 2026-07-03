@@ -93,7 +93,7 @@ export const deleteReview = async (req: Request, res: Response) => {
 
     if (!removed)
       return res
-        .status(404)
+       
         .json({ success: false, message: "Review not found" });
 
     res.status(200).json({
