@@ -94,7 +94,5 @@ export const deleteOrder = async (req: Request, res: Response) => {
     const order = await OrderModel.findByIdAndDelete(req.params.id);
     if (!order) return res.status(404).json({ message: "Order not found" });
     return res.status(200).json({ message: "Order deleted" });
-  } catch (error: any) {
-    return res.status(500).json({ message: error.message });
-  }
+  } catch (error: any) {}
 };
