@@ -23,7 +23,7 @@ router.post("/", validate(createCategorySchema), createCategory);
 //  Get all
 router.get("/", getAllCategories);
 
-
+//  Get single
 router.get("/:id", validate(getSingleCategorySchema), getSingleCategory);
 
 //  Update
