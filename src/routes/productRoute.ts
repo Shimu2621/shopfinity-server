@@ -20,6 +20,6 @@ router.get("/", getAllProducts);
 router.get("/featured-categories", getFeaturedCategoryProducts);
 router.get("/:id", getSingleProduct);
 router.put("/:id", validate(updateProductSchema), updateProduct);
-router.delete("/:id", deleteProduct);
+// router.delete("/:id", deleteProduct);
 
 export default router;
